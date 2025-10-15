@@ -1,0 +1,25 @@
+# === базовые зависимости ===
+torch==2.1.2+cu124         # стабильная версия PyTorch с CUDA 12.4
+torchvision==0.16.2+cu124
+torchaudio==2.1.2+cu124
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# === экосистема Hugging Face ===
+transformers==4.41.2
+sentence-transformers==2.2.2
+huggingface-hub==0.23.4
+tokenizers==0.19.1
+safetensors==0.4.4
+
+# === LangChain и Chroma ===
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-huggingface==0.0.7
+chromadb==0.5.7
+
+# === дополнительные утилиты ===
+numpy==1.26.4
+pandas==2.2.3
+tqdm==4.66.5
+pymorphy3==2.0.2
+pymorphy3-dicts-ru==2.4.417150.4580142

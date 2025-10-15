@@ -1,0 +1,14 @@
+# virtualenvs
+venv/
+.venv/
+
+# python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# editor / system
+.vscode/
+.idea/
+.DS_Store
+.env
